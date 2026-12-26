@@ -44,16 +44,17 @@
   <!-- <meta name="msvalidate.01" content="PASTE_TOKEN_HERE"> -->
 
   <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i&display=swap" rel="stylesheet">
 
   <!-- Vendor CSS Files -->
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/icofont/icofont.min.css" rel="stylesheet">
-  <link href="assets/vendor/remixicon/remixicon.css" rel="stylesheet">
-  <link href="assets/vendor/owl.carousel/assets/owl.carousel.min.css" rel="stylesheet">
-  <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
-  <link href="assets/vendor/academicons/css/academicons.min.css" rel="stylesheet">
-  <link href="assets/vendor/venobox/venobox.css" rel="stylesheet">
+  <link href="assets/vendor/icofont/icofont.min.css" rel="stylesheet" media="print" onload="this.media='all'">
+  <link href="assets/vendor/remixicon/remixicon.css" rel="stylesheet" media="print" onload="this.media='all'">
+  <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet" media="print" onload="this.media='all'">
+  <link href="assets/vendor/academicons/css/academicons.min.css" rel="stylesheet" media="print" onload="this.media='all'">
+  <link href="assets/vendor/venobox/venobox.css" rel="stylesheet" media="print" onload="this.media='all'">
 
   <!-- Template Main CSS File -->
   <link href="assets/css/style.css" rel="stylesheet">
@@ -137,6 +138,21 @@
             "https://en.wikipedia.org/wiki/BRAC_University",
             "https://www.wikidata.org/wiki/Q4836325"
           ]
+        }
+      ],
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "ISC2 Certified in Cybersecurity (CC)",
+          "credentialCategory": "certification",
+          "url": "https://www.credly.com/badges/e5432281-6e11-487f-b524-ba48144b0966/public_url",
+          "recognizedBy": { "@type": "Organization", "name": "ISC2", "url": "https://www.isc2.org/" }
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "MSc in Cyber Security with Distinction",
+          "credentialCategory": "degree",
+          "recognizedBy": { "@type": "CollegeOrUniversity", "name": "University of Malaya", "url": "https://www.um.edu.my/" }
         }
       ],
       "knowsAbout": [
@@ -275,7 +291,7 @@
 
     <div class="container">
 
-      <h1><a href="index.html">Tahbib Manzoor</a></h1>
+      <h1><a href="/">Tahbib Manzoor</a></h1>
       <h2 style="color:#fff">I'm <span class="typing" style="color:#12D640"></span></h2>
       <nav class="nav-menu d-none d-lg-block">
         <ul>
@@ -307,6 +323,8 @@
 
     </div>
   </header><!-- End Header -->
+
+  <main>
 
   <!-- ======= About Section ======= -->
   <section id="about" class="about">
@@ -418,7 +436,7 @@
 
 
             <div class="col-md-4 mt-4 mt-md-0 icon-box edu-card" data-aos="fade-up" data-aos-delay="100" style="padding:0px 0px;padding-bottom: 5px;display: inline-block;">
-              <img src="assets/img/education/39_big.jpg" class="img-fluid" alt="Cantonment English School &amp; College campus">
+              <img loading="lazy" decoding="async" width="700" height="343" src="assets/img/education/cantonment-english-school.webp" class="img-fluid" alt="Cantonment English School &amp; College campus">
               <!-- <h4 style="text-align:left;"><a href="https://ahduni.edu.in/" target="_blank" style="color:#12d640">Ahmedabad University</a><br> </h4> -->
               <h4 style="text-align:left;color:#fff;padding: 5px 10px;"><em>Cantonment English School & College</em></h4>
               <h6 style="text-align:left;padding: 0px 10px;">May20, 2014</h6>
@@ -426,7 +444,7 @@
               
             </div>
             <div class="col-md-4 mt-4 mt-md-0 icon-box edu-card" data-aos="fade-up" data-aos-delay="100" style="padding:0px 0px;padding-bottom: 5px;display: inline-block;">
-              <img src="assets/img/education/39_big.jpg" class="img-fluid" alt="Cantonment English School &amp; College campus">
+              <img loading="lazy" decoding="async" width="700" height="343" src="assets/img/education/cantonment-english-school.webp" class="img-fluid" alt="Cantonment English School &amp; College campus">
               <!-- <h4 style="text-align:left;"><a href="https://ahduni.edu.in/" target="_blank" style="color:#12d640">Ahmedabad University</a><br> </h4> -->
               <h4 style="text-align:left;color:#fff;padding: 5px 10px;"><em>Cantonment English School & College</em></h4>
               <h6 style="text-align:left;padding: 0px 10px;">August 19, 2016</h6>
@@ -434,14 +452,14 @@
               
             </div>
             <div class="col-md-4 mt-4 mt-md-0 icon-box edu-card" data-aos="fade-up" data-aos-delay="100" style="padding:0px 0px;padding-bottom: 5px;display: inline-block; min-height: 300px;">
-              <img src="assets/img/education/bracu.avif" class="img-fluid" alt="BRAC University logo">
+              <img loading="lazy" decoding="async" width="1300" height="804" src="assets/img/education/bracu.avif" class="img-fluid" alt="BRAC University logo">
               <p style="text-align:left;color:#fff;padding: 5px 10px;"><em>BSc in Computer Science & Engineering</em></p>
               <h5 style="text-align:left;padding: 0px 10px;">January 2017 - December 2022</h5>
               <h6 style="text-align:left;color:#fff;padding: 0px 10px;">Completed Thesis on "Hate Speech Detection Using Machine Learning Techniques"</h6>
             </div>
             
             <div class="col-md-4 mt-4 mt-md-0 icon-box edu-card" data-aos="fade-up" data-aos-delay="100" style="padding:0px 0px;padding-bottom: 5px;display: inline-block; min-height: 300px;">
-              <img src="assets/img/education/image.png" class="img-fluid" alt="University of Malaya logo">
+              <img loading="lazy" decoding="async" width="800" height="518" src="assets/img/education/university-of-malaya.webp" class="img-fluid" alt="University of Malaya logo">
               <p style="text-align:left;color:#fff;padding: 5px 10px;"><em>Masters in Cyber Security (Course Mode)</em></p>
               <h5 style="text-align:left;padding: 0px 10px;">October 2024 - October 2025</h5>
               <h6 style="text-align:left;color:#fff;padding: 0px 10px;">Graduated with Distinction, CGPA-3.93 .</h6>
@@ -461,22 +479,22 @@
    
         <div class="col-lg-4 col-md-6 portfolio-item filter-app" style="position: absolute; left: 0px; top: 0px;">
           <div class="portfolio-wrap">
-            <img src="assets/img/certification/ISC2-CC.png" class="img-fluid" alt="ISC2 Certified in Cybersecurity (CC) certificate">
+            <img loading="lazy" decoding="async" width="800" height="616" src="assets/img/certification/isc2-certified-in-cybersecurity.webp" class="img-fluid" alt="ISC2 Certified in Cybersecurity (CC) certificate">
             <div class="portfolio-info">
               <h4>Certified in Cybersecurity</h4>
               <div class="portfolio-links">
-                <a href="https://www.credly.com/badges/e5432281-6e11-487f-b524-ba48144b0966/public_url" target="_blank" title="Certificate"><i class="bx bx-link"></i></a>
+                <a href="https://www.credly.com/badges/e5432281-6e11-487f-b524-ba48144b0966/public_url" target="_blank" title="Certified in Cybersecurity" aria-label="Certified in Cybersecurity: view certificate"><i class="bx bx-link"></i></a>
               </div>
             </div>
            </div>
           </div>
            <div class="col-lg-4 col-md-6 portfolio-item filter-app" style="position: absolute; left: 0px; top: 0px;">
           <div class="portfolio-wrap">
-            <img src="assets/img/certification/gc.jpeg" class="img-fluid" alt="Foundations of Cybersecurity certificate">
+            <img loading="lazy" decoding="async" width="800" height="619" src="assets/img/certification/google-foundations-of-cybersecurity.webp" class="img-fluid" alt="Foundations of Cybersecurity certificate">
             <div class="portfolio-info">
               <h4>Foundation of Cybersecurity</h4>
               <div class="portfolio-links">
-                <a href="https://coursera.org/verify/W3YD3TCN7MT2" target="_blank" title="Certificate"><i class="bx bx-link"></i></a>
+                <a href="https://coursera.org/verify/W3YD3TCN7MT2" target="_blank" title="Foundation of Cybersecurity" aria-label="Foundation of Cybersecurity: view certificate"><i class="bx bx-link"></i></a>
               </div>
             </div>
            </div>
@@ -484,44 +502,44 @@
           
          <div class="col-lg-4 col-md-6 portfolio-item filter-app" style="position: absolute; left: 0px; top: 0px;">
           <div class="portfolio-wrap">
-            <img src="assets/img/certification/image.png" class="img-fluid" alt="CyberOps certificate">
+            <img loading="lazy" decoding="async" width="800" height="534" src="assets/img/certification/cisco-cyberops-associate.webp" class="img-fluid" alt="CyberOps certificate">
             <div class="portfolio-info">
               <h4>Cyberops</h4>
               <div class="portfolio-links">
-                <a href="https://drive.google.com/file/d/103U9mIW9mVS-HL93FCJu8RGbEtckDE5-/view?usp=sharing" target="_blank" title="Certificate"><i class="bx bx-link"></i></a>
+                <a href="https://drive.google.com/file/d/103U9mIW9mVS-HL93FCJu8RGbEtckDE5-/view?usp=sharing" target="_blank" title="Cyberops" aria-label="Cyberops: view certificate"><i class="bx bx-link"></i></a>
               </div>
             </div>
            </div>
           </div>
 <div class="col-lg-4 col-md-6 portfolio-item filter-app" style="position: absolute; left: 0px; top: 0px;">
           <div class="portfolio-wrap">
-            <img src="assets/img/certification/robu.png" class="img-fluid" alt="Basic Robotics certificate">
+            <img loading="lazy" decoding="async" width="800" height="592" src="assets/img/certification/basic-robotics.webp" class="img-fluid" alt="Basic Robotics certificate">
             <div class="portfolio-info">
               <h4>Basic Robotics</h4>
               <div class="portfolio-links">
-                <a href="https://drive.google.com/file/d/1BiLTDDkfJ892fo1bOx3sMMhCRdhxW6dq/view?usp=drive_link" target="_blank" title="Certificate"><i class="bx bx-link"></i></a>
+                <a href="https://drive.google.com/file/d/1BiLTDDkfJ892fo1bOx3sMMhCRdhxW6dq/view?usp=drive_link" target="_blank" title="Basic Robotics" aria-label="Basic Robotics: view certificate"><i class="bx bx-link"></i></a>
               </div>
             </div>
            </div>
           </div>
         <div class="col-lg-4 col-md-6 portfolio-item filter-app" style="position: absolute; left: 370px; top: 0px;">
           <div class="portfolio-wrap">
-            <img src="assets/img/certification/TAHBIB BRAC OTHERS_0005.jpg" class="img-fluid" alt="Yoga certificate">
+            <img loading="lazy" decoding="async" width="800" height="619" src="assets/img/certification/yoga.webp" class="img-fluid" alt="Yoga certificate">
             <div class="portfolio-info">
               <h4>Yoga Certificate</h4>
               <div class="portfolio-links">
-                <a href="https://drive.google.com/file/d/1A2dXQQvDeP_SrlT_Kfy_i4z_4Zaqt9mJ/view?usp=drive_link" target="_blank" title="Certificate"><i class="bx bx-link"></i></a>
+                <a href="https://drive.google.com/file/d/1A2dXQQvDeP_SrlT_Kfy_i4z_4Zaqt9mJ/view?usp=drive_link" target="_blank" title="Yoga Certificate" aria-label="Yoga Certificate: view certificate"><i class="bx bx-link"></i></a>
               </div>
             </div>
           </div>
         </div>
         <div class="col-lg-4 col-md-6 portfolio-item filter-app" style="position: absolute; left: 370px; top: 0px;">
           <div class="portfolio-wrap">
-            <img src="assets/img/certification/Screenshot 2024-03-04 at 8.48.31 PM.png" class="img-fluid" alt="Web development certificate">
+            <img loading="lazy" decoding="async" width="800" height="532" src="assets/img/certification/web-development.webp" class="img-fluid" alt="Web development certificate">
             <div class="portfolio-info">
               <h4>Web Development Certificate</h4>
               <div class="portfolio-links">
-                <a href="https://drive.google.com/file/d/1QzjiFgvHiKr1HTQMbpusSFstOQUB11Uc/view?usp=drive_link" target="_blank" title="Certificate"><i class="bx bx-link"></i></a>
+                <a href="https://drive.google.com/file/d/1QzjiFgvHiKr1HTQMbpusSFstOQUB11Uc/view?usp=drive_link" target="_blank" title="Web Development Certificate" aria-label="Web Development Certificate: view certificate"><i class="bx bx-link"></i></a>
               </div>
             </div>
           </div>
@@ -529,11 +547,11 @@
 
         <div class="col-lg-4 col-md-6 portfolio-item filter-app" style="position: absolute; left: 740px; top: 0px;">
           <div class="portfolio-wrap">
-            <img src="assets/img/education/tahbib.jpg" class="img-fluid" alt="Recommendation letter for Tahbib Manzoor">
+            <img loading="lazy" decoding="async" width="800" height="1131" src="assets/img/certification/dhaka-bank-recommendation-letter.webp" class="img-fluid" alt="Recommendation letter for Tahbib Manzoor">
             <div class="portfolio-info">
               <h4>Recommendation Letter</h4>
               <div class="portfolio-links">
-                <a href="https://drive.google.com/file/d/14kI9vIplp6e8AbAR-FW9r8_iwNh-O1Gl/view?usp=drive_link" target="_blank" title="Certificate"><i class="bx bx-link"></i></a>
+                <a href="https://drive.google.com/file/d/14kI9vIplp6e8AbAR-FW9r8_iwNh-O1Gl/view?usp=drive_link" target="_blank" title="Recommendation Letter" aria-label="View recommendation letter"><i class="bx bx-link"></i></a>
               </div>
             </div>
           </div>
@@ -545,7 +563,7 @@
             <div class="portfolio-info">
               <h4>Deep Learning with Tensorflow</h4>
               <div class="portfolio-links">
-                <a href="https://drive.google.com/file/d/1FSwPt19EzY_tpvqkE6igtLf3gccKcssC/view?usp=sharing" target="_blank" title="Certificate"><i class="bx bx-link"></i></a>
+                <a href="https://drive.google.com/file/d/1FSwPt19EzY_tpvqkE6igtLf3gccKcssC/view?usp=sharing" target="_blank" title="Deep Learning with Tensorflow" aria-label="Deep Learning with Tensorflow: view certificate"><i class="bx bx-link"></i></a>
               </div>
             </div>
           </div>
@@ -553,11 +571,11 @@
 
         <div class="col-lg-4 col-md-6 portfolio-item filter-project" style="position: absolute; left: 370px; top: 218.875px;">
           <div class="portfolio-wrap">
-            <img src="assets/img/certification/robu.png" class="img-fluid" alt="Machine Learning with Python certificate">
+            <img loading="lazy" decoding="async" width="800" height="592" src="assets/img/certification/basic-robotics.webp" class="img-fluid" alt="Machine Learning with Python certificate">
             <div class="portfolio-info">
               <h4>Machine Learning with Python</h4>
               <div class="portfolio-links">
-                <a href="https://drive.google.com/file/d/1gimySw_NPzCJ54dqZ2j2wYyz-JDOg-S0/view?usp=sharing" target="_blank" title="Certificate"><i class="bx bx-link"></i></a>
+                <a href="https://drive.google.com/file/d/1gimySw_NPzCJ54dqZ2j2wYyz-JDOg-S0/view?usp=sharing" target="_blank" title="Machine Learning with Python" aria-label="Machine Learning with Python: view certificate"><i class="bx bx-link"></i></a>
               </div>
             </div>
           </div>
@@ -570,7 +588,7 @@
             <div class="portfolio-info">
               <h4>Neural Networks and Deep Learning</h4>
               <div class="portfolio-links">
-                <a href="https://www.coursera.org/account/accomplishments/certificate/ELXZ6FE2BU7X?utm_medium=certificate&amp;utm_source=link&amp;utm_campaign=copybutton_certificate/" target="_blank" title="Certificate"><i class="bx bx-link"></i></a>
+                <a href="https://www.coursera.org/account/accomplishments/certificate/ELXZ6FE2BU7X?utm_medium=certificate&amp;utm_source=link&amp;utm_campaign=copybutton_certificate/" target="_blank" title="Neural Networks and Deep Learning" aria-label="Neural Networks and Deep Learning: view certificate"><i class="bx bx-link"></i></a>
               </div>
             </div>
           </div>
@@ -687,12 +705,12 @@
           <center><h4>Network Scanner</h4></center>
           <div class="portfolio-wrap">
             
-            <img src="assets/img/project/unnamed.png" class="img-fluid" alt="Network Scanner project screenshot" style="width:300px; height:200px;">
+            <img loading="lazy" decoding="async" width="512" height="512" src="assets/img/project/network-scanner.webp" class="img-fluid" alt="Network Scanner project" style="width:300px; height:200px;">
             <div class="portfolio-info">
               
               <div class="portfolio-links">
                 <h4>Network Scanner</h4>
-                <a href="projects/ns.html" data-gall="portfolioDetailsGallery" data-vbtype="iframe" class="venobox" title="Project Details"><i class="bx bx-info-circle"></i></a>
+                <a href="projects/ns.html" data-gall="portfolioDetailsGallery" data-vbtype="iframe" class="venobox" title="Network Scanner" aria-label="Network Scanner project details"><i class="bx bx-info-circle"></i></a>
               </div>
             </div>
           </div>
@@ -701,12 +719,12 @@
           <center><h4>Scan Tracer</h4></center>
           <div class="portfolio-wrap">
             
-            <img src="assets/img/project/asd.png" class="img-fluid" alt="ScanTracer project screenshot" style="width:300px; height:200px;">
+            <img loading="lazy" decoding="async" width="512" height="512" src="assets/img/project/scantracer.webp" class="img-fluid" alt="ScanTracer project" style="width:300px; height:200px;">
             <div class="portfolio-info">
               
               <div class="portfolio-links">
                 <h4>ScanTracer</h4>
-                <a href="projects/scantracer.html" data-gall="portfolioDetailsGallery" data-vbtype="iframe" class="venobox" title="Project Details"><i class="bx bx-info-circle"></i></a>
+                <a href="projects/scantracer.html" data-gall="portfolioDetailsGallery" data-vbtype="iframe" class="venobox" title="ScanTracer" aria-label="ScanTracer project details"><i class="bx bx-info-circle"></i></a>
               </div>
             </div>
           </div>
@@ -715,12 +733,12 @@
           <center><h4>Threat Classifier</h4></center>
           <div class="portfolio-wrap">
             
-            <img src="assets/img/project/2.webp" class="img-fluid" alt="ThreatClassifier project screenshot" style="width:300px; height:200px;">
+            <img loading="lazy" decoding="async" width="600" height="600" src="assets/img/project/threatclassifier.webp" class="img-fluid" alt="ThreatClassifier project" style="width:300px; height:200px;">
             <div class="portfolio-info">
               
               <div class="portfolio-links">
                 <h4>Threat Classifier</h4>
-                <a href="projects/threatclassifier.html" data-gall="portfolioDetailsGallery" data-vbtype="iframe" class="venobox" title="Project Details"><i class="bx bx-info-circle"></i></a>
+                <a href="projects/threatclassifier.html" data-gall="portfolioDetailsGallery" data-vbtype="iframe" class="venobox" title="ThreatClassifier" aria-label="ThreatClassifier project details"><i class="bx bx-info-circle"></i></a>
               </div>
             </div>
           </div>
@@ -729,12 +747,12 @@
           <center><h4>Discord Clone</h4></center>
           <div class="portfolio-wrap">
             
-            <img src="assets/img/project/discord.png" class="img-fluid" alt="Discord clone project screenshot" style="width:300px; height:200px;">
+            <img loading="lazy" decoding="async" width="464" height="464" src="assets/img/project/discord-clone.webp" class="img-fluid" alt="Discord Clone project" style="width:300px; height:200px;">
             <div class="portfolio-info">
               
               <div class="portfolio-links">
                 <h4>Discord Clone</h4>
-                <a href="projects/discord.html" data-gall="portfolioDetailsGallery" data-vbtype="iframe" class="venobox" title="Project Details"><i class="bx bx-info-circle"></i></a>
+                <a href="projects/discord.html" data-gall="portfolioDetailsGallery" data-vbtype="iframe" class="venobox" title="Discord Clone" aria-label="Discord Clone project details"><i class="bx bx-info-circle"></i></a>
               </div>
             </div>
           </div>
@@ -743,12 +761,12 @@
         <div class="col-lg-4 col-md-6 portfolio-item filter-app">
           <center><h4>Doctors Appointment</h4></center>
           <div class="portfolio-wrap">
-            <img src="assets/img/project/doctor.jpeg" class="img-fluid" alt="Doctors appointment app screenshot"style="width:300px; height:200px;">
+            <img loading="lazy" decoding="async" width="600" height="480" src="assets/img/project/doctors-appointment.webp" class="img-fluid" alt="Doctors Appointment project" style="width:300px; height:200px;">
             <div class="portfolio-info">
               <h4>Doctors Appointment</h4>
               
               <div class="portfolio-links">
-                <a href="projects/doctor.html" data-gall="portfolioDetailsGallery" data-vbtype="iframe" class="venobox" title="Project Details"><i class="bx bx-info-circle"></i></a>
+                <a href="projects/doctor.html" data-gall="portfolioDetailsGallery" data-vbtype="iframe" class="venobox" title="Doctors Appointment" aria-label="Doctors Appointment project details"><i class="bx bx-info-circle"></i></a>
               </div>
             </div>
           </div>
@@ -757,13 +775,13 @@
         <div class="col-lg-4 col-md-6 portfolio-item filter-app">
           <center><h4>Database Management</h4></center>
           <div class="portfolio-wrap">
-            <img src="assets/img/project/database-blue.png" class="img-fluid" alt="Database management system project"style="width:300px; height:200px;">
+            <img loading="lazy" decoding="async" width="600" height="343" src="assets/img/project/database-management.webp" class="img-fluid" alt="Database management system project"style="width:300px; height:200px;">
             <div class="portfolio-info">
               
               <div class="portfolio-links">
                 <h4>Database Management</h4>
 
-                <a href="projects/dbms.html" data-gall="portfolioDetailsGallery" data-vbtype="iframe" class="venobox" title="Project Details"><i class="bx bx-info-circle"></i></a>
+                <a href="projects/dbms.html" data-gall="portfolioDetailsGallery" data-vbtype="iframe" class="venobox" title="Database Management" aria-label="Database Management project details"><i class="bx bx-info-circle"></i></a>
               </div>
             </div>
           </div>
@@ -783,11 +801,11 @@
           <!-- <br> -->
           <center><h4>Deposit Pension Calculator</h4></center>
           <div class="portfolio-wrap">
-            <img src="assets/img/project/deposit.jpeg" class="img-fluid" alt="Deposit pension scheme calculator project"style="width:300px; height:200px;">
+            <img loading="lazy" decoding="async" width="297" height="170" src="assets/img/project/deposit.jpeg" class="img-fluid" alt="Deposit pension scheme calculator project"style="width:300px; height:200px;">
             <div class="portfolio-info">
               <h4>Deposit Pension Calculator</h4>
               <div class="portfolio-links">
-                <a href="projects/gan.html" data-gall="portfolioDetailsGallery" data-vbtype="iframe" class="venobox" title="Project Details"><i class="bx bx-info-circle"></i></a>
+                <a href="projects/gan.html" data-gall="portfolioDetailsGallery" data-vbtype="iframe" class="venobox" title="Deposit Pension Calculator" aria-label="Deposit Pension Calculator project details"><i class="bx bx-info-circle"></i></a>
               </div>
             </div>
           </div>
@@ -813,22 +831,22 @@
           <div class="col-md-12 mt-4 mt-md-0 icon-box" data-aos="fade-up" data-aos-delay="100" style="background:#fff">
             <h4 style="text-align:left;color:#09203a">Languages and Databases</h4>
                 <p style="text-align:left;">
-                  <img src="https://www.vectorlogo.zone/logos/python/python-horizontal.svg" alt="vectorlogo.zone" height="50" width="150">
-                  <img src="https://www.vectorlogo.zone/logos/java/java-horizontal.svg" alt="vectorlogo.zone" height="50" width="120">
-                  <img src="https://www.vectorlogo.zone/logos/w3_html5/w3_html5-ar21.svg" alt="vectorlogo.zone">
-                  <img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/CSS3_logo_and_wordmark.svg" alt="upload.wikimedia.org" height="60" width="90">
-                  <img src="https://www.vectorlogo.zone/logos/mysql/mysql-horizontal.svg" alt="vectorlogo.zone" height="70" width="130">
-                  <img src="https://www.svgrepo.com/show/353478/bash-icon.svg" alt="vectorlogo.zone" height="50" width="190">
+                  <img loading="lazy" src="https://www.vectorlogo.zone/logos/python/python-horizontal.svg" alt="Python" height="50" width="150">
+                  <img loading="lazy" src="https://www.vectorlogo.zone/logos/java/java-horizontal.svg" alt="Java" height="50" width="120">
+                  <img loading="lazy" src="https://www.vectorlogo.zone/logos/w3_html5/w3_html5-ar21.svg" alt="HTML5">
+                  <img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/d/d5/CSS3_logo_and_wordmark.svg" alt="CSS3" height="60" width="90">
+                  <img loading="lazy" src="https://www.vectorlogo.zone/logos/mysql/mysql-horizontal.svg" alt="MySQL" height="70" width="130">
+                  <img loading="lazy" src="https://www.svgrepo.com/show/353478/bash-icon.svg" alt="Bash" height="50" width="190">
                  
                 </p>
             </div>
             <div class="col-md-12 mt-4 mt-md-0 icon-box" data-aos="fade-up" data-aos-delay="100" style="background:#fff">
               <h4 style="text-align:left;color:#09203a">Frameworks</h4>
               <p style="text-align:left;">
-                <img src="https://assets.streamlinehq.com/image/private/w_300,h_300,ar_1/f_auto/v1/icons/logos/metasploit-h33wivgvlvgtk3wmoejxq.png/metasploit-rkuireddk3p5vdgf5mil5.png?_a=DAJFJtWIZAAC" alt="Metasploit" style="height:60px; margin-right:10px;">
-                <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-ar21.svg" alt="TensorFlow">
-                <img src="https://www.svgrepo.com/show/330767/kalilinux.svg" alt="Kali Linux" style="height:70px; margin-right:10px;">
-                <img src="https://www.vectorlogo.zone/logos/ansible/ansible-ar21.svg" alt="Ansible">
+                <img loading="lazy" src="https://assets.streamlinehq.com/image/private/w_300,h_300,ar_1/f_auto/v1/icons/logos/metasploit-h33wivgvlvgtk3wmoejxq.png/metasploit-rkuireddk3p5vdgf5mil5.png?_a=DAJFJtWIZAAC" alt="Metasploit" style="height:60px; margin-right:10px;">
+                <img loading="lazy" src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-ar21.svg" alt="TensorFlow">
+                <img loading="lazy" src="https://www.svgrepo.com/show/330767/kalilinux.svg" alt="Kali Linux" style="height:70px; margin-right:10px;">
+                <img loading="lazy" src="https://www.vectorlogo.zone/logos/ansible/ansible-ar21.svg" alt="Ansible">
           
               </p>
             </div>
@@ -836,13 +854,13 @@
           <div class="col-md-12 mt-4 mt-md-0 icon-box" data-aos="fade-up" data-aos-delay="100" style="background:#fff">
             <h4 style="text-align:left;color:#09203a">Tools</h4>
             <p style="text-align:left;">
-              <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-ar21.svg" alt="Git">
-              <img src="https://cdn.brandfetch.io/idHnSFcYKj/w/168/h/90/theme/dark/logo.png?c=1bfwsmEH20zzEfSNTed" alt="Postman"> 
-              <img src="https://upload.wikimedia.org/wikipedia/commons/8/8f/GNS3_logo.png" alt="GNS3" style="height:60px; margin-right:10px;">
-              <img src="https://upload.wikimedia.org/wikipedia/commons/d/df/Wireshark_icon.svg" alt="Wireshark" style="height:60px; margin-right:10px;">
-              <img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Virtualbox_logo.png" alt="VirtualBox" style="height:60px; margin-right:10px;">
+              <img loading="lazy" src="https://www.vectorlogo.zone/logos/git-scm/git-scm-ar21.svg" alt="Git">
+              <img loading="lazy" src="https://cdn.brandfetch.io/idHnSFcYKj/w/168/h/90/theme/dark/logo.png?c=1bfwsmEH20zzEfSNTed" alt="Postman"> 
+              <img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/8/8f/GNS3_logo.png" alt="GNS3" style="height:60px; margin-right:10px;">
+              <img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/d/df/Wireshark_icon.svg" alt="Wireshark" style="height:60px; margin-right:10px;">
+              <img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Virtualbox_logo.png" alt="VirtualBox" style="height:60px; margin-right:10px;">
               
-              <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-ar21.svg" alt="VS Code">
+              <img loading="lazy" src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-ar21.svg" alt="VS Code">
             </p>
           </div>
           
@@ -1034,42 +1052,42 @@
       </div>
       <div class="row">
         <div class="col-md-3 mt-4 mt-md-0 icon-box" data-aos="fade-up" data-aos-delay="100">
-          <a href="https://drive.google.com/file/d/135vTvXgZuzSUHV1-q_XF9IR3Ds5pphJJ/view?usp=sharing" target="_blank"><div class="icon"><i class="icofont-page"></i></div></a>
+          <a href="https://drive.google.com/file/d/135vTvXgZuzSUHV1-q_XF9IR3Ds5pphJJ/view?usp=sharing" target="_blank" tabindex="-1" aria-hidden="true"><div class="icon"><i class="icofont-page"></i></div></a>
           <h4 class="title"><a href="https://drive.google.com/file/d/135vTvXgZuzSUHV1-q_XF9IR3Ds5pphJJ/view?usp=sharing" target="_blank">Resume</a></h4>
           <p class="description" style="color:#fff;">The link contains downloadable resume</p>
         </div>
         <div class="col-md-3 mt-4 mt-md-0 icon-box" data-aos="fade-up">
-          <a href="https://github.com/rajaprerak/LeetCode_Problems" target="_blank"><div class="icon"><i class="icofont-link"></i></div></a>
+          <a href="https://github.com/rajaprerak/LeetCode_Problems" target="_blank" tabindex="-1" aria-hidden="true"><div class="icon"><i class="icofont-link"></i></div></a>
           <h4 class="title"><a href="https://github.com/rajaprerak/LeetCode_Problems" target="_blank">LeetCode Repository</a></h4>
           <p class="description" style="color:#fff;"> The github repository contains leetcode problems solution in python.</p>
         </div>
         <div class="col-md-3 mt-4 mt-md-0 icon-box" data-aos="fade-up" data-aos-delay="100">
-          <a href="https://scholar.google.com/citations?user=CeykqkIAAAAJ&amp;hl=en" target="_blank"><div class="icon"><i class="icofont-graduate-alt"></i></div></a>
+          <a href="https://scholar.google.com/citations?user=CeykqkIAAAAJ&amp;hl=en" target="_blank" tabindex="-1" aria-hidden="true"><div class="icon"><i class="icofont-graduate-alt"></i></div></a>
           <h4 class="title"><a href="https://scholar.google.com/citations?user=CeykqkIAAAAJ&amp;hl=en" target="_blank">Google Scholar</a></h4>
           <p class="description" style="color:#fff;">Research publications and citation profile</p>
         </div>
         <div class="col-md-3 mt-4 mt-md-0 icon-box" data-aos="fade-up" data-aos-delay="100">
-          <a href="https://ieeexplore.ieee.org/author/202570910953483" target="_blank"><div class="icon"><i class="icofont-badge"></i></div></a>
+          <a href="https://ieeexplore.ieee.org/author/202570910953483" target="_blank" tabindex="-1" aria-hidden="true"><div class="icon"><i class="icofont-badge"></i></div></a>
           <h4 class="title"><a href="https://ieeexplore.ieee.org/author/202570910953483" target="_blank">IEEE Author Profile</a></h4>
           <p class="description" style="color:#fff;">Published works indexed on IEEE Xplore</p>
         </div>
         <div class="col-md-3 mt-4 mt-md-0 icon-box" data-aos="fade-up" data-aos-delay="100">
-          <a href="https://orcid.org/0009-0001-3008-3391" target="_blank"><div class="icon"><i class="icofont-id-card"></i></div></a>
+          <a href="https://orcid.org/0009-0001-3008-3391" target="_blank" tabindex="-1" aria-hidden="true"><div class="icon"><i class="icofont-id-card"></i></div></a>
           <h4 class="title"><a href="https://orcid.org/0009-0001-3008-3391" target="_blank">ORCID</a></h4>
           <p class="description" style="color:#fff;">Persistent researcher identifier</p>
         </div>
         <div class="col-md-3 mt-4 mt-md-0 icon-box" data-aos="fade-up" data-aos-delay="100">
-          <a href="https://www.researchgate.net/profile/Tahbib-Manzoor" target="_blank"><div class="icon"><i class="icofont-flask"></i></div></a>
+          <a href="https://www.researchgate.net/profile/Tahbib-Manzoor" target="_blank" tabindex="-1" aria-hidden="true"><div class="icon"><i class="icofont-flask"></i></div></a>
           <h4 class="title"><a href="https://www.researchgate.net/profile/Tahbib-Manzoor" target="_blank">ResearchGate</a></h4>
           <p class="description" style="color:#fff;">Research profile and publication network</p>
         </div>
         <div class="col-md-3 mt-4 mt-md-0 icon-box" data-aos="fade-up" data-aos-delay="100">
-          <a href="https://linktr.ee/mtahbib" target="_blank"><div class="icon"><i class="icofont-link"></i></div></a>
+          <a href="https://linktr.ee/mtahbib" target="_blank" tabindex="-1" aria-hidden="true"><div class="icon"><i class="icofont-link"></i></div></a>
           <h4 class="title"><a href="https://linktr.ee/mtahbib" target="_blank">Linktree</a></h4>
           <p class="description" style="color:#fff;">All profiles and links in one place</p>
         </div>
         <!-- <div class="col-md-3 mt-4 mt-md-0 icon-box" data-aos="fade-up" data-aos-delay="100">
-          <a href="https://techingenious.herokuapp.com/" target="_blank"><div class="icon"><i class="icofont-page"></i></div></a>
+          <a href="https://techingenious.herokuapp.com/" target="_blank" tabindex="-1" aria-hidden="true"><div class="icon"><i class="icofont-page"></i></div></a>
           <h4 class="title"><a href="https://techingenious.herokuapp.com/" target="_blank">Blog</a></h4>
           <p class="description" style="color:#fff;">Blog containing articles on AI, coding, development</p>
         </div> -->
@@ -1166,11 +1184,13 @@
         </div>
       </div>
 
-      <!-- <div id="sfczmlqxr5caww28rswrt8849ghbekgnh3j" ></div><script type="text/javascript" src="https://counter1.stat.ovh/private/counter.js?c=zmlqxr5caww28rswrt8849ghbekgnh3j&down=async" async></script><noscript><a href="https://www.freecounterstat.com" title="free web counter"><img src="https://counter1.stat.ovh/private/freecounterstat.php?c=zmlqxr5caww28rswrt8849ghbekgnh3j" border="0" title="free web counter" alt="free web counter" style="visibility: none;"></a></noscript> -->
+      <!-- <div id="sfczmlqxr5caww28rswrt8849ghbekgnh3j" ></div><script type="text/javascript" src="https://counter1.stat.ovh/private/counter.js?c=zmlqxr5caww28rswrt8849ghbekgnh3j&down=async" async></script><noscript><a href="https://www.freecounterstat.com" title="free web counter"><img loading="lazy" src="https://counter1.stat.ovh/private/freecounterstat.php?c=zmlqxr5caww28rswrt8849ghbekgnh3j" border="0" title="free web counter" alt="free web counter" style="visibility: none;"></a></noscript> -->
     </div>
   </section>
 
   <!-- End Contact Section -->
+
+  </main>
 
   <!-- Vendor JS Files -->
   <script src="assets/vendor/jquery/jquery.min.js"></script>

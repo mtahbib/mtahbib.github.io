@@ -5,7 +5,13 @@
   <title>Tech Blog | Tahbib Manzoor</title>
   <meta name="description" content="Tech blog by Tahbib Manzoor built with Flask, SQLAlchemy and Bootstrap, with an admin panel for creating, editing and deleting posts.">
   <link rel="canonical" href="https://www.tahbibmanzoor.com/projects/blog.html">
-  <meta content="" name="keywords">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Tahbib Manzoor">
+    <meta property="og:title" content="Tech Blog | Tahbib Manzoor">
+    <meta property="og:description" content="Tech blog by Tahbib Manzoor built with Flask, SQLAlchemy and Bootstrap, with an admin panel for creating, editing and deleting posts.">
+    <meta property="og:url" content="https://www.tahbibmanzoor.com/projects/blog.html">
+    <meta property="og:image" content="https://www.tahbibmanzoor.com/assets/img/profile/tahbib-manzoor.jpg">
+    <meta name="twitter:card" content="summary">
 
   <!-- Favicons -->
   <link rel="icon" href="../favicon.ico" sizes="any">
@@ -13,15 +19,11 @@
   <link href="../apple-touch-icon.png" rel="apple-touch-icon">
 
   <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i&display=swap" rel="stylesheet">
 
   <!-- Vendor CSS Files -->
   <link href="../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="../assets/vendor/icofont/icofont.min.css" rel="stylesheet">
-  <link href="../assets/vendor/remixicon/remixicon.css" rel="stylesheet">
-  <link href="../assets/vendor/owl.carousel/assets/owl.carousel.min.css" rel="stylesheet">
-  <link href="../assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
-  <link href="../assets/vendor/venobox/venobox.css" rel="stylesheet">
 
   <!-- Template Main CSS File -->
   <link href="../assets/css/style.css" rel="stylesheet">
@@ -45,7 +47,7 @@
 
           <div class="col-lg-12 portfolio-info">
             <br>
-            <h2 style="color:#12d640">Tech Blog</h2>
+            <h1 style="color:#12d640;font-size:2rem">Tech Blog</h1>
 
             <ul>
               <li><strong>Tech Stack</strong>: Flask, SQLAlchemy, Python, Heroku, Postgres, Bootstrap, HTML, CSS</li>
@@ -67,21 +69,12 @@
     </div><!-- End Portfolio Details -->
   </main><!-- End #main -->
 
- <!-- Vendor JS Files -->
-  <script async="" src="//www.google-analytics.com/analytics.js"></script><script src="assets/vendor/jquery/jquery.min.js"></script>
-  <script src="../assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="../assets/vendor/jquery.easing/jquery.easing.min.js"></script>
-  <script src="../assets/vendor/php-email-form/validate.js"></script>
-  <script src="../assets/vendor/waypoints/jquery.waypoints.min.js"></script>
-  <script src="../assets/vendor/counterup/counterup.min.js"></script>
-  <script src="../assets/vendor/owl.carousel/owl.carousel.min.js"></script>
-  <script src="../assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-  <script src="../assets/vendor/venobox/venobox.min.js"></script>
+ <nav id="site-links" class="container" aria-label="Site" style="padding-bottom:40px">
+  <a href="/">Tahbib Manzoor</a> &middot; <a href="threatclassifier.html">ThreatClassifier</a> &middot; <a href="scantracer.html">ScanTracer</a> &middot; <a href="ns.html">Network Scanner</a>
+</nav>
+<!-- The homepage opens these pages in a lightbox, where the links are not needed. -->
+<script>if (window.self !== window.top) document.getElementById('site-links').remove();</script>
 
-  <!-- Template Main JS File -->
-  <script src="../assets/js/main.js"></script>
-
-  <script>if( window.self == window.top ) { (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m) })(window,document,'script','//www.google-analytics.com/analytics.js','ga'); ga('create', 'UA-55234356-4', 'auto'); ga('send', 'pageview'); } </script>
 
 </body>
 </html>
